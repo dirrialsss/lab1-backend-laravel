@@ -1,0 +1,90 @@
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #15417a;
+}
+
+.teacher-name {
+    font-size: 32px;
+    color: #2d3748;
+    font-weight: 700;
+}
+.return-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 20px;
+    background: #6c757d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 22px;
+}
+.return-btn:hover {
+    background: #5a6268;
+    transform: translateX(-5px);
+}
+.return-btn::before {
+    content: "←";
+    margin-right: 8px;
+    font-size: 18px;
+}
+.courses-section {
+    margin-top: 30px;
+}
+
+.section-title {
+    font-size: 24px;
+    color: #2d3748;
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 5px solid #487cbb;
+}
+
+.courses-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.courses-table th {
+    background: #70aac1;
+    color: white;
+    padding: 15px;
+    font-weight: 600;
+}
+
+.courses-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.courses-table tr:last-child td {
+    border-bottom: none;
+}
+
+.course-name {
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.course-hours {
+    text-align: center;
+    background: #e2e8f0;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.course-semester {
+    font-weight: 500;
+}
+
